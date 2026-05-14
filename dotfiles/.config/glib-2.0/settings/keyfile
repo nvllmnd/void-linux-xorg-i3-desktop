@@ -1,0 +1,16 @@
+[org/blueman/general]
+window-properties=[1900, 2114, 10, 36]
+
+[org/gtk/settings/file-chooser]
+window-position=(410, 670)
+window-size=(1096, 822)
+date-format='regular'
+location-mode='path-bar'
+show-hidden=true
+show-size-column=true
+show-type-column=true
+sidebar-width=156
+sort-column='name'
+sort-directories-first=false
+sort-order='ascending'
+type-format='category'

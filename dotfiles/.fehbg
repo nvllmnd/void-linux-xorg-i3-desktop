@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+
+
+watch -n600 -x feh --no-fehbg --bg-scale --randomize ~/.wallpapers/*
+

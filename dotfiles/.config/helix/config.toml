@@ -1,0 +1,31 @@
+theme = "snazzy"
+
+
+[editor]
+line-number = "relative"
+true-color = true
+end-of-line-diagnostics = "hint"
+popup-border = "all"
+clipboard-provider = "x-clip"
+bufferline = "multiple"
+
+[editor.cursor-shape]
+insert = "bar"
+normal = "block"
+select = "underline"
+
+[editor.file-picker]
+hidden = false
+
+[editor.indent-guides]
+render = true
+rainbow-option = "normal"
+
+
+[editor.lsp]
+display-messages = true
+display-inlay-hints = true
+
+
+[editor.inline-diagnostics]
+cursor-line = "warning"
