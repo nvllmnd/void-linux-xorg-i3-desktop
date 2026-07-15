@@ -50,7 +50,7 @@ tiling_drag modifier titlebar
 
 # start a terminal
 #bindsym $mod+Return exec rio 
-bindsym $mod+Return exec kitty
+bindsym $mod+Return exec wezterm
 
 # kill focused window
 bindsym $mod+Shift+q kill
@@ -138,9 +138,6 @@ set $ws10 "10"
 #floating_modifier $mod
 
 
-bindsym $mod+w workspace prev
-bindsym $mod+Shift+w workspace next 
-
 # switch to workspace
 bindsym $mod+1 workspace number $ws1
 bindsym $mod+2 workspace number $ws2
@@ -171,6 +168,11 @@ bindsym $mod+Shift+c reload
 bindsym $mod+Shift+r restart
 # exit i3 (logs you out of your X session)
 bindsym $mod+Shift+e exec "i3-nagbar -t warning -m 'You pressed the exit shortcut. Do you really want to exit i3? This will end your X session.' -B 'Yes, exit i3' 'i3-msg exit'"
+
+workspace_auto_back_and_forth yes
+bindsym $mod+w workspace back_and_forth
+bindsym $mod+Shift+w move container to workspace back_and_forth; workspace back_and_forth
+
 
 # resize window (you can also use the mouse for that)
 mode "resize" {
